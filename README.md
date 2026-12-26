@@ -4,6 +4,8 @@ A cozy place to plan and write stories, in English and Thai.
 
 **[Try it live](https://little-chapters.onrender.com)**. No account needed: start writing as a guest, or sign in to keep your stories. The first visit can take up to a minute while the free server wakes up.
 
+[![A bookshelf with four 3D books, each with its own cover art, word count and chapter progress](docs/bookshelf.png)](https://little-chapters.onrender.com)
+
 ## What it does
 
 - **Write:** a distraction-free chapter editor with autosave, focus mode and word counts, including Thai, which has no spaces between words.
