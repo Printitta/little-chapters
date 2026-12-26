@@ -78,7 +78,10 @@ html:has(> .on-wall) { overflow-x: hidden; }
 .manuscript .shelf-card progress { margin: 14px 0 7px; }
 .manuscript .shelf-card .metric, .shelf-card .metric span { color: #fff; }
 .shelf-place:hover strong { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
-.empty-shelf { display: flex; align-items: flex-end; gap: 22px; margin: 26px 0 44px; padding: 0; border: 0; background: none; color: #fff; text-align: left; font-size: 16px; }
+.empty-shelf { display: flex; flex-direction: column; align-items: flex-start; gap: 24px; margin: 26px 0 44px; padding: 0; border: 0; background: none; color: #fff; text-align: left; font-size: 16px; }
+/* Same space above and below the text. Padding, because a margin would collapse out of the red wall */
+.wall:has(> .empty-shelf:last-child) { padding-bottom: 27px; }
+.empty-shelf:last-child { margin-bottom: 0; }
 .empty-book { display: grid; place-items: center; width: 150px; height: 215px; border: 2px dashed #ffffffa6; border-radius: 2px 5px 5px 2px; }
 .manuscript .empty-book .icon { width: 28px; height: 28px; }
 .empty-shelf:hover .empty-book { background: #ffffff1a; }
