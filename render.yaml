@@ -1,0 +1,23 @@
+# Render reads this file to set up the site: https://render.com/docs/blueprint-spec
+services:
+  - type: web
+    name: little-chapters
+    runtime: python
+    plan: free
+    region: singapore # next to the Neon database
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app --bind 0.0.0.0:$PORT --workers 1 --threads 8 --timeout 60
+    # A plain file, so these checks do not keep the database awake
+    healthCheckPath: /static/brand/favicon.svg
+    envVars:
+      - key: HTTPS
+        value: "1"
+      - key: SECRET_KEY
+        generateValue: true
+      # Render asks for these three when the site is first created
+      - key: DATABASE_URL
+        sync: false
+      - key: CLERK_PUBLISHABLE_KEY
+        sync: false
+      - key: CLERK_SECRET_KEY
+        sync: false

@@ -1,0 +1,5 @@
+{% extends 'base.html' %}{% block title %}{{ t('Stage name') }} · Little Chapters{% endblock %}{% block content %}
+<section class="narrow"><h1>{{ t('What name do you write under?') }}</h1>
+<p>{{ t('Your stories can carry a stage name instead of your account name. You can add more later and choose one for each story.') }}</p>
+<form method="post"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><label>{{ t('Stage name') }}<input name="pen_name" maxlength="80" autocomplete="off" required autofocus></label><button class="primary wide">{{ t('Save stage name') }}</button></form>
+<form method="post"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><input type="hidden" name="skip" value="1"><button class="quiet">{{ t('Skip for now') }}</button></form></section>{% endblock %}

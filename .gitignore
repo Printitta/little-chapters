@@ -1,0 +1,8 @@
+.venv/
+instance/
+__pycache__/
+.env
+.venv-py39/
+# Notes for making the logo, not part of the site
+static/brand/logo-prompt.txt
+.DS_Store

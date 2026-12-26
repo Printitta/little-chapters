@@ -1,0 +1,5 @@
+<label>{{ t('Stage name') }}<select name="pen_name_id" data-pen-name>
+<option value="">{{ t('No stage name') }}</option>
+{% for name in pen_names %}<option value="{{ name.id }}" {% if name.id == current_pen_name %}selected{% endif %}>{{ name.name }}</option>
+{% endfor %}<option value="new">{{ t('Another stage name…') }}</option>
+</select></label><label class="new-pen-name">{{ t('New stage name') }}<input name="pen_name" maxlength="80" autocomplete="off"></label>

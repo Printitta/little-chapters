@@ -1,0 +1,6 @@
+{% from 'icons.html' import trophy_art %}{# What an account adds. Used on the guest home page and beside the sign-in form. #}
+<ul class="why-list">
+<li><span class="why-art why-books" aria-hidden="true"><i></i><i></i><i></i></span><div><h3>{{ t('Keep your stories') }}</h3><p>{{ t('Guest drafts stay in this browser and are deleted {n} days after your last visit. With an account they stay until you delete them, on any device.', n=guest_days) }}</p></div></li>
+<li><span class="why-art why-dates" aria-hidden="true">{% for day in ['12', '24', '31'] %}<span class="date-leaf"><span></span><b>{{ day }}</b></span>{% endfor %}</span><div><h3>{{ t('See what is due next') }}</h3><p>{{ t('Your home page shows your calendar, your next deadlines and the chapter you were writing.') }}</p></div></li>
+<li><span class="why-art why-trophies" aria-hidden="true">{{ trophy_art({'kind': 'words', 'tier': 1}) }}{{ trophy_art({'kind': 'book', 'tier': 3}) }}{{ trophy_art({'kind': 'chapters', 'tier': 2}) }}</span><div><h3>{{ t('Collect trophies') }}</h3><p>{{ t('Earn them for words, chapters, milestones and finished books, and keep them on your own shelf.') }} <a href="/trophies">{{ t('See all trophies') }}</a></p></div></li>
+</ul>

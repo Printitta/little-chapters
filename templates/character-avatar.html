@@ -1,0 +1,1 @@
+{% if person.has_image %}<img class="cast-avatar" src="/stories/{{ story.id }}/characters/{{ person.id }}/image" alt="" loading="lazy">{% else %}<span class="cast-avatar avatar-initial" aria-hidden="true">{{ initial(person.title) }}</span>{% endif %}
